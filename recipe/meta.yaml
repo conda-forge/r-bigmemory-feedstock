@@ -3,7 +3,7 @@
 
 package:
   name: r-bigmemory
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 5b87d62c23dbebcc186b7df0b4216a6e43d5fd3455e8bd767dd801f103db42f8
 
 build:
-  number: 0
+  number: 1
   rpaths:
     - lib/R/lib/
     - lib/
